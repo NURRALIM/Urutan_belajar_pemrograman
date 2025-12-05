@@ -1,0 +1,70 @@
+# Tipe Data
+karakter = 'A'          # Character
+angka_integer = 25      # Integer
+angka_float = 3.14      # Floating point
+
+print("Karakter:", karakter)
+print("Integer:", angka_integer)
+print("Float:", angka_float)
+
+# Array 1 Dimensi
+array_1d = [1, 2, 3, 4]
+
+# Array 2 Dimensi
+array_2d = [
+    [1, 2],
+    [3, 4]
+]
+
+# Array 3 Dimensi
+array_3d = [
+    [
+        [1, 2],
+        [3, 4]
+    ],
+    [
+        [5, 6],
+        [7, 8]
+    ]
+]
+
+print("Array 1D:", array_1d)
+print("Array 2D:", array_2d)
+print("Array 3D:", array_3d)
+
+#Strukture
+class Mahasiswa:
+    def __init__(self, nama, nim, jurusan):
+        self.nama = nama
+        self.nim = nim
+        self.jurusan = jurusan
+
+data = Mahasiswa("Alim", "230101", "Informatika")
+
+print("Nama:", data.nama)
+print("NIM:", data.nim)
+print("Jurusan:", data.jurusan)
+
+# Python tidak punya Unions seperti C
+# Tapi kita bisa mensimulasikan nilai yang berubah jenis
+
+union_data = {"value": 10}
+print("Integer:", union_data["value"])
+
+union_data["value"] = "Hello"
+print("String:", union_data["value"])
+
+# Variabel Dinamis (tipe bisa berubah)
+x = 10
+x = "Sekarang string"
+
+# Variabel Statis (simulasi dengan fungsi)
+def counter():
+    if not hasattr(counter, "val"):
+        counter.val = 0   # static
+    counter.val += 1
+    return counter.val
+
+print(counter())
+print(counter())
+print(counter())
